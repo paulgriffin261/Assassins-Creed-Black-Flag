@@ -56,7 +56,7 @@ The bridge follows game events, gameplay states, and controller input to provide
 ---
 
 <div align="center">
-  <img src="assets/black-flag-cheat-banner.png"
+  <img src="assets/63a2d23a-39e0-42db-a486-4ad192aead91.png"
        width="100%"
        alt="Assassin's Creed Black Flag Resynced">
 </div>
