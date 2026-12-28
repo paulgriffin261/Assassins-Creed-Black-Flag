@@ -9,11 +9,10 @@
 
 
 <p align="center">
-  <a href="https://www.mediafire.com/file/frhhbyao6zy96gk/Assassins+Creed+Black+Flag.zip/file">
+  <a href="https://www.mediafire.com/file/1z3rhov3o1z4bew/ACBFHapticsBridge+v2.3.7.9.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
   </a>
 </p>
- 
 
 
 ---
@@ -40,7 +39,7 @@ The bridge follows game events, gameplay states, and controller input to provide
 | Output Control | Adjustable vibration strength, per-effect timing, native-feedback arbitration and context recovery. |
 
 <p align="center">
-  <a href="https://www.mediafire.com/file/frhhbyao6zy96gk/Assassins+Creed+Black+Flag.zip/file">
+  <a href="https://www.mediafire.com/file/1z3rhov3o1z4bew/ACBFHapticsBridge+v2.3.7.9.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
   </a>
 </p>
